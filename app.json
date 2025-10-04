@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Eco Store",
+    "slug": "eco-store",
+    "scheme": "eco-store",
+    "ios": {
+      "bundleIdentifier": "com.gotzellll.eco-store",
+      "associatedDomains": [
+        "applinks:3j3gvvdp-3000.use2.devtunnels.ms"
+      ],
+      "appleTeamId": "A37Q5VM7ZA"
+    },
+    "android": {
+      "package": "com.gotzellll.eco_store",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ],
+          "data": [
+            {
+              "scheme": "eco-store"
+            }
+          ]
+        },
+        {
+          "autoVerify": true,
+          "action": "VIEW",
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ],
+          "data": [
+            {
+              "scheme": "https",
+              "host": "3j3gvvdp-3000.use2.devtunnels.ms",
+              "pathPrefix": "/auth-callback.web"
+            }
+          ]
+        }
+      ]
+    },
+    "extra": {
+      "EXPO_PUBLIC_BRIDGE_URL": "https://3j3gvvdp-3000.use2.devtunnels.ms/connect",
+      "EXPO_PUBLIC_STACKS_NETWORK": "testnet",
+      "eas": {
+        "projectId": "2db47155-5572-4256-bf79-8ab2b8c2ab85"
+      }
+    }
+  }
+}

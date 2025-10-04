@@ -1,0 +1,233 @@
+# OSX
+#
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Node
+#
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+.pnpm-debug.log*
+
+# Expo
+#
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# React Native
+#
+# Build artifacts
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+*.keystore
+
+# fastlane
+#
+# It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
+# screenshots whenever they are needed.
+# For more information about the recommended setup visit:
+# https://docs.fastlane.tools/best-practices/source-control/
+
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# Bundle artifacts
+*.jsbundle
+
+# iOS
+#
+ios/Pods/
+ios/.xcode.env.local
+Podfile.lock
+xcuserdata/
+*.xcworkspace
+!default.xcworkspace
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.hmap
+*.ipa
+*.xcuserstate
+ios/.xcode.env.local
+
+# Android
+#
+android/app/build/
+android/app/release/
+android/app/debug/
+android/.gradle/
+android/.idea/
+android/captures/
+android/local.properties
+*.iml
+*.hprof
+.cxx/
+*.apk
+*.aab
+
+# Gradle
+.gradle/
+build/
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+lerna-debug.log*
+
+# ENV files
+.env
+.env*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Secrets and credentials
+google-services.json
+GoogleService-Info.plist
+*.keystore
+*.jks
+*.p12
+*.pem
+*.cert
+*.key
+
+# Temporary files
+*.swp
+*.swo
+*~
+.tmp/
+tmp/
+
+# IDE
+#
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.atom/
+.settings/
+.project
+.classpath
+.c9/
+*.launch
+*.iml
+.factorypath
+.buildpath
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# TypeScript
+*.tsbuildinfo
+*.tsbuildinfo.*
+
+# EAS
+eas-build-*.ipa
+eas-build-*.apk
+eas-build-*.aab
+
+# Clarity
+#
+# Clarity smart contracts
+contracts/.cache/
+contracts/coverage/
+contracts/node_modules/
+contracts/.env
+contracts/.clarinet/
+contracts/.DS_Store
+
+# Clarity test files
+*.clar-test
+
+# Stacks blockchain data
+stacks-blockchain/
+mocknet/
+devnet/
+
+# Clarity artifacts
+deployments/
+artifacts/
+
+# Stacks wallet and keys
+.wallet.json
+wallet-data/
+
+# Misc
+#
+.cache/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# dotenv environment variables file
+.env.test
+
+# parcel-bundler cache (https://parceljs.org/)
+.parcel-cache
+
+# Serverless directories
+.serverless/
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# macOS Finder
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
